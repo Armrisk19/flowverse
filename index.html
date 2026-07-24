@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#07080d" />
+  <meta name="description" content="FLOWVERSE — create music, join challenges, share clips, and earn rewards." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>FLOWVERSE</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" data-view="home" aria-label="FLOWVERSE home"><span class="brand-mark">F</span><span>FLOWVERSE</span></button>
+      <div class="top-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+        <button class="icon-btn badge-wrap" data-view="messages" aria-label="Messages">✦<span class="tiny-badge">3</span></button>
+        <button class="avatar-btn" data-view="profile" aria-label="Profile">FC</button>
+      </div>
+    </header>
+
+    <main id="app" aria-live="polite"></main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button data-view="home" class="nav-item active"><span>⌂</span><small>Home</small></button>
+      <button data-view="discover" class="nav-item"><span>◈</span><small>Discover</small></button>
+      <button data-view="create" class="nav-create"><span>＋</span></button>
+      <button data-view="rewards" class="nav-item"><span>✧</span><small>Earn</small></button>
+      <button data-view="profile" class="nav-item"><span>◎</span><small>Profile</small></button>
+    </nav>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
