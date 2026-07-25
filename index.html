@@ -7,13 +7,30 @@
   <meta name="description" content="FLOWVERSE — create music, join challenges, share clips, and earn rewards." />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icon-180.png" />
   <link rel="stylesheet" href="styles.css" />
   <title>FLOWVERSE</title>
 </head>
 <body>
+  <a class="skip-link" href="#app">Skip to creator feed</a>
+  <div class="cosmic-background" aria-hidden="true">
+    <span class="cosmic-orbit orbit-one"></span>
+    <span class="cosmic-orbit orbit-two"></span>
+    <span class="cosmic-glow"></span>
+  </div>
   <div class="app-shell">
     <header class="topbar">
-      <button class="brand" data-view="home" aria-label="FLOWVERSE home"><span class="brand-mark">V</span><span>FLOWVERSE</span></button>
+      <button class="brand" data-view="home" aria-label="FLOWVERSE home">
+        <span class="fv-logo fv-logo-small" aria-hidden="true">
+          <span class="fv-ring"></span>
+          <span class="fv-letter fv-f">F</span>
+          <span class="fv-letter fv-v">V</span>
+          <span class="fv-spark spark-one"></span>
+          <span class="fv-spark spark-two"></span>
+          <span class="fv-spark spark-three"></span>
+        </span>
+        <span class="brand-copy"><strong>FLOWVERSE</strong><small>Creator universe</small></span>
+      </button>
       <div class="top-actions">
         <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
         <button class="icon-btn badge-wrap" data-view="messages" aria-label="Messages">✉<span class="tiny-badge">3</span></button>
@@ -26,7 +43,7 @@
     <nav class="bottom-nav" aria-label="Main navigation">
       <button data-view="home" class="nav-item active"><span>⌂</span><small>Home</small></button>
       <button data-view="discover" class="nav-item"><span>◈</span><small>Discover</small></button>
-      <button data-view="create" class="nav-create"><span>＋</span></button>
+      <button data-view="create" class="nav-create" aria-label="Create"><span>＋</span><small>Create</small></button>
       <button data-view="rewards" class="nav-item"><span>✧</span><small>Earn</small></button>
       <button data-view="profile" class="nav-item"><span>◎</span><small>Profile</small></button>
     </nav>

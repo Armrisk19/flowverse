@@ -37,3 +37,12 @@ Upload this folder to a GitHub repository and import it into Vercel as a static 
 
 ## Suggested data model
 Profiles, follows, posts, media_assets, reactions, comments, circles, circle_members, challenges, challenge_entries, votes, point_ledger, reward_campaigns, messages, notifications, reports, blocks, creator_analytics.
+
+
+## Cosmic FV refresh
+
+- Animated FV identity in the header, hero portal and profile
+- Brown/cream creator-universe background with gold and white star fields
+- Brighter central content lane with darker brown side depth
+- Larger touch targets, stronger active navigation and clearer hierarchy
+- Motion-reduction and keyboard-focus accessibility support
